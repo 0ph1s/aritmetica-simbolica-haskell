@@ -79,15 +79,14 @@ Para sair do GHCi:
 ## Estrutura do repositório
 
 ```text
-tasksJP/
+aritmetica-simbolica-haskell/
 ├── README.md
 └── SomaSimbolicaFormal/
     ├── somaSimbolica.hs              # Implementação principal da soma
     ├── AbordagemAvançada/
     │   ├── Prototipo.hs               # Protótipo com conceitos funcionais avançados
     │   └── docTecnica.pdf
-    ├── docs/                          # Documentação e materiais explicativos
-    └── fontes/                        # Referências de estudo
+    └── docs/                          # Documentação e materiais explicativos
 ```
 
 ## Próximas etapas
@@ -106,7 +105,22 @@ tasksJP/
 
 ## Materiais de apoio
 
-Os diretórios `SomaSimbolicaFormal/docs/` e `SomaSimbolicaFormal/fontes/` reúnem explicações, apresentações e referências utilizadas no desenvolvimento e estudo do projeto.
+O diretório `SomaSimbolicaFormal/docs/` reúne explicações e apresentações do projeto.
+
+## Referências
+
+- Graham Hutton, *Programming in Haskell*.
+- Bartosz Milewski, *Category Theory for Programmers*.
+- Philip Wadler, *Comprehending Monads*.
+- Alexandre Garcia de Oliveira, *Haskell: uma introdução à programação funcional*.
+- Robert L. Bocchino Jr., *Monads, Categories, and Computation*.
+- Marvin Jah, *Monads and their Applications in Haskell*.
+- *Applied Category Theory: Monads and Haskell*.
+- *Composable Representable* (série Crème de la Crem).
+- *A Survey of Automated Techniques for Formal Software Verification*.
+- *Máquinas de estados finitos em linguagens de programação funcional pura*.
+- *Maximal-Munch Tokenization*.
+- *Neuro-Symbolic Proof Generation for Scaling*.
 
 ## Contexto acadêmico
 
