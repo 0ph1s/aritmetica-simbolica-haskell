@@ -4,7 +4,7 @@ Soma de números decimais feita **apenas com símbolos**: os dígitos são trata
 
 Projeto acadêmico desenvolvido a partir de desafios propostos pelo professor João Paulo.
 
-> **Status atual:** a **soma** está implementada. Subtração, multiplicação e divisão são próximos passos.
+> **Status atual:** a **soma** está implementada. Os próximos passos são a multiplicação e a divisão.
 
 ## A ideia
 
@@ -104,7 +104,6 @@ somaLista ["10", "20", "3"]  -- "33"
 ## Próximos passos
 
 - [x] Soma simbólica
-- [ ] Subtração simbólica
 - [ ] Multiplicação simbólica
 - [ ] Divisão simbólica
 - [ ] Testes automatizados
