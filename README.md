@@ -21,19 +21,9 @@ A diferença é que o computador não "soma": ele só consulta, para cada combin
 
 O algoritmo é uma **Máquina de Mealy**: a saída de cada passo depende do estado atual e da entrada.
 
-```mermaid
-stateDiagram-v2
-    direction LR
-    [*] --> SemVaiUm
-    SemVaiUm --> SemVaiUm : (1) d1+d2 < 10 / d1+d2
-    SemVaiUm --> ComVaiUm : (2) d1+d2 ≥ 10 / d1+d2−10
-    ComVaiUm --> ComVaiUm : (3) d1+d2+1 ≥ 10 / d1+d2+1−10
-    ComVaiUm --> SemVaiUm : (4) d1+d2+1 < 10 / d1+d2+1
-    SemVaiUm --> [*] : fim da entrada / nada
-    ComVaiUm --> [*] : fim da entrada / 1
-```
+![Diagrama de estados: SemVaiUm e ComVaiUm, com as transições conforme a soma da coluna, e o fim da fita emitindo vazio ou 1](SomaSimbolicaFormal/docs/diagrama-mealy.png)
 
-Cada seta é lida como `condição / dígito emitido`. As fórmulas descrevem o comportamento; no código, cada resultado está escrito na tabela.
+Cada seta mostra a condição e o dígito emitido. As fórmulas descrevem o comportamento; no código, cada resultado está escrito na tabela.
 
 | Elemento | No projeto |
 | --- | --- |
