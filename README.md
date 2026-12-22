@@ -21,7 +21,7 @@ A diferença é que o computador não "soma": ele só consulta, para cada combin
 
 O algoritmo é uma **Máquina de Mealy**: a saída de cada passo depende do estado atual e da entrada.
 
-![Diagrama de estados: SemVaiUm e ComVaiUm, com as transições conforme a soma da coluna](SomaSimbolicaFormal/docs/diagrama-mealy.png)
+![Diagrama de estados: SemVaiUm e ComVaiUm, com as transições conforme a soma da coluna](SomaSimbolicaFormal/docs/diagrama-mealy-2-estados.png)
 
 Cada seta mostra a condição e o dígito emitido. As fórmulas descrevem o comportamento; no código, cada resultado está escrito na tabela.
 
